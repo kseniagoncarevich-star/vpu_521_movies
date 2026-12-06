@@ -1,0 +1,8 @@
+﻿.movies
+{
+    display:flex;
+    justify-content: center;
+    flex-wrap:wrap;
+    /*width:90%;*/
+    margin:32px auto;
+}
