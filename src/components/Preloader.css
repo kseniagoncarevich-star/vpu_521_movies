@@ -1,6 +1,7 @@
 ﻿.lds-ellipsis,
 .lds-ellipsis div {
     box-sizing: border-box;
+    margin: 40px auto 0;
 }
 
 .lds-ellipsis {
