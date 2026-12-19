@@ -97,7 +97,11 @@ class Search extends React.Component
                             )
                         }
                     </div>
-                    <button className="btn" onClick={ this.nextPage}>Next</button>
+                    {
+                        this.state.page < numbers.length - 1 ?
+                        <button className="btn" onClick={this.nextPage}>Next</button> :
+                        <button className="btn invisible" onClick={this.nextPage}>Next</button>
+                    }
                 </div>
             </>
         )

@@ -51,3 +51,9 @@
     color:#006E81;
     font-weight:bold;
 }
+
+.invisible 
+{
+    visibility: hidden;
+    pointer-events: none;
+}
